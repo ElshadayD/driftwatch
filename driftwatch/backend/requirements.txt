@@ -1,9 +1,0 @@
-fastapi
-uvicorn[standard]
-python-multipart
-pandas>=2
-numpy
-scipy>=1.11
-scikit-learn
-httpx
-pytest

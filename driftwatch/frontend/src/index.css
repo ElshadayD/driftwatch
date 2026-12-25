@@ -1,4 +1,0 @@
-@import "tailwindcss";
-@theme { --font-sans: "IBM Plex Sans", system-ui, sans-serif; --color-ink: #14263d; --color-mist: #eef2f5; --color-ref: #6b819c; --color-cur: #c2386b; }
-body { @apply bg-mist text-ink font-sans; }
-.panel { @apply rounded-lg border border-slate-200 bg-white p-5; }
