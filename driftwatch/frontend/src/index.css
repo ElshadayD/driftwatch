@@ -1,0 +1,6 @@
+@import "tailwindcss";
+@theme { --font-sans: "IBM Plex Sans", system-ui, sans-serif; --color-side: #1a1f2b; --color-head: #27335a; --color-pick: #3d5c38; }
+:root { color-scheme: dark; }
+html { scroll-behavior: smooth; }
+body { @apply bg-[#141824] text-slate-200 font-sans; }
+.panel { @apply rounded-md border border-slate-700/60 bg-[#1e2331] p-4; }
